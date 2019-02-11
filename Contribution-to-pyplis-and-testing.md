@@ -32,3 +32,5 @@ The command line option `--test 1` indicates that they should be run in test mod
 > * acting as a frontend to Continuous Integration servers, greatly reducing boilerplate and merging CI and shell
 
 [tox](https://tox.readthedocs.io) automaticaly creates virtual environments for which it installs all packages specified  in `requirements.txt`. tox itself can be installed via `$ pip install tox`. The test environments have to be specified in [`tox.ini`](https://github.com/jgliss/pyplis/blob/py3/tox.ini), in that case you can run `$ tox` in the pyplis root directory from the console. It will run all tests and example scripts on multi-versions of python and notify you if any errors occure.
+
+**Note:** tox was not designed to work with conda environments. The above simple code will not work, but there are workarounds avaialable. To be continued.
